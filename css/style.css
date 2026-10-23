@@ -231,14 +231,15 @@ section{ padding: 96px 0; }
    ========================================================= */
 .hero{
   position: relative;
-  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 55%, #2C5C58 100%);
+    background:
+    linear-gradient(90deg, rgba(22,50,63,0.92) 0%, rgba(22,50,63,0.72) 50%, rgba(22,50,63,0.30) 100%),
+    url('../images/news/lancement-projet.jpg') center / cover no-repeat;
   color: var(--white);
   overflow:hidden;
   padding: 90px 0 0;
 }
 .hero .container{
-  display:grid;
-  grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: 1fr;
   gap: 48px;
   align-items:center;
   position:relative;
@@ -551,3 +552,11 @@ section{ padding: 96px 0; }
 .timeline-year{ font-family: var(--font-mono); font-weight:700; color: var(--navy); }
 .timeline-item h4{ font-size:1.02rem; }
 .timeline-item p{ color: var(--ink-soft); margin-top:6px; font-size:0.94rem; }
+
+@media (max-width: 860px){
+  .hero{
+    background:
+      linear-gradient(180deg, rgba(22,50,63,0.88) 0%, rgba(22,50,63,0.75) 100%),
+      url('../images/hero/hero.jpg') center / cover no-repeat;
+  }
+}
