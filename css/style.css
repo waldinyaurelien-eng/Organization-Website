@@ -557,6 +557,6 @@ section{ padding: 96px 0; }
   .hero{
     background:
       linear-gradient(180deg, rgba(22,50,63,0.88) 0%, rgba(22,50,63,0.75) 100%),
-      url('../images/hero/hero.jpg') center / cover no-repeat;
+      url('../images/news/lancement-projet.jpg') center / cover no-repeat;
   }
 }
