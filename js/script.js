@@ -1,5 +1,5 @@
 /* =========================================================
-   Organisation Horizon — script.js
+   Organisation Fondamac — script.js
    Interactions minimales : menu mobile, apparition au scroll,
    formulaire de contact (sans backend pour l'instant).
    ========================================================= */
@@ -74,7 +74,7 @@ if (contactForm) {
     if (!valid) return;
 
     var texte =
-      'Bonjour Organisation Horizon,%0A%0A' +
+      'Bonjour Organisation Fondamac,%0A%0A' +
       'Nom : ' + encodeURIComponent(name.value.trim()) + '%0A' +
       'Email : ' + encodeURIComponent(email.value.trim()) + '%0A%0A' +
       'Message :%0A' + encodeURIComponent(message.value.trim());
