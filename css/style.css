@@ -233,7 +233,7 @@ section{ padding: 96px 0; }
   position: relative;
     background:
     linear-gradient(90deg, rgba(22,50,63,0.92) 0%, rgba(22,50,63,0.72) 50%, rgba(22,50,63,0.30) 100%),
-    url('../images/hero/WhatsApp\ Image\ 2026-12-01\ at\ 12.09.33\ AM.jpeg') center / cover no-repeat;
+    url('../images/hero/heroo.jpeg') center / cover no-repeat;
   color: var(--white);
   overflow:hidden;
   padding: 90px 20 0;
@@ -557,6 +557,6 @@ section{ padding: 96px 0; }
   .hero{
     background:
       linear-gradient(180deg, rgba(22,50,63,0.88) 0%, rgba(22,50,63,0.75) 100%),
-      url('../images/hero/WhatsApp\ Image\ 2026-12-01\ at\ 12.09.33\ AM.jpeg') center / cover no-repeat;
+      url('../images/hero/heroo.jpeg') center / cover no-repeat;
   }
 }
